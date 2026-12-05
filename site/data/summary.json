@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28 13:33 UTC",
+ "generated_at": "2026-12-05 13:42 UTC",
  "data": {
   "first_date": "2000-08-23",
-  "last_date": "2026-11-27"
+  "last_date": "2026-12-04"
  },
  "cost_bps": 2.0,
  "assets": [
@@ -12,67 +12,67 @@
    "out_of_sample_start": "2003-09-11",
    "metrics": {
     "buy_and_hold": {
-     "cagr": 0.08872,
-     "volatility": 0.18753,
-     "sharpe": 0.54723,
+     "cagr": 0.08862,
+     "volatility": 0.18748,
+     "sharpe": 0.54682,
      "max_drawdown": -0.57113,
-     "total_return": 6.2109,
-     "years": 23.24206,
-     "calmar": 0.15534,
+     "total_return": 6.2077,
+     "years": 23.2619,
+     "calmar": 0.15516,
      "time_invested": 1.0,
      "switches": 0
     },
     "hmm_filter": {
-     "cagr": 0.08735,
-     "volatility": 0.14484,
-     "sharpe": 0.65095,
+     "cagr": 0.08697,
+     "volatility": 0.14482,
+     "sharpe": 0.64859,
      "max_drawdown": -0.27285,
-     "total_return": 6.00378,
-     "years": 23.24206,
-     "calmar": 0.32015,
-     "time_invested": 0.93785,
-     "switches": 101
+     "total_return": 5.95857,
+     "years": 23.2619,
+     "calmar": 0.31875,
+     "time_invested": 0.93791,
+     "switches": 102
     },
     "vol_rule": {
-     "cagr": 0.03362,
-     "volatility": 0.0897,
-     "sharpe": 0.41361,
+     "cagr": 0.03359,
+     "volatility": 0.08966,
+     "sharpe": 0.41344,
      "max_drawdown": -0.21714,
      "total_return": 1.15661,
-     "years": 23.24206,
-     "calmar": 0.15483,
-     "time_invested": 0.53013,
+     "years": 23.2619,
+     "calmar": 0.15469,
+     "time_invested": 0.52968,
      "switches": 243
     },
     "hmm_lookahead": {
-     "cagr": 0.13246,
-     "volatility": 0.13638,
-     "sharpe": 0.98056,
+     "cagr": 0.13311,
+     "volatility": 0.13748,
+     "sharpe": 0.97806,
      "max_drawdown": -0.24735,
-     "total_return": 17.01214,
-     "years": 23.24206,
-     "calmar": 0.53551,
-     "time_invested": 0.93802,
-     "switches": 33
+     "total_return": 17.30185,
+     "years": 23.2619,
+     "calmar": 0.53816,
+     "time_invested": 0.94046,
+     "switches": 34
     }
    },
    "threshold_sensitivity": [
     {
      "threshold": 0.3,
-     "sharpe": 0.66956,
-     "cagr": 0.08736,
+     "sharpe": 0.66446,
+     "cagr": 0.08657,
      "max_drawdown": -0.28282
     },
     {
      "threshold": 0.5,
-     "sharpe": 0.65095,
-     "cagr": 0.08735,
+     "sharpe": 0.64859,
+     "cagr": 0.08697,
      "max_drawdown": -0.27285
     },
     {
      "threshold": 0.7,
-     "sharpe": 0.67507,
-     "cagr": 0.09358,
+     "sharpe": 0.67449,
+     "cagr": 0.09347,
      "max_drawdown": -0.2966
     }
    ],
@@ -84,41 +84,41 @@
      "stressed"
     ],
     "bic": {
-     "1": 21373.11144,
-     "2": 18611.08072,
-     "3": 18014.41861
+     "1": 21386.52843,
+     "2": 18626.29044,
+     "3": 18029.47443
     },
     "transition": [
      [
-      0.9674,
-      0.03259,
+      0.96747,
+      0.03252,
       1e-05
      ],
      [
-      0.03398,
-      0.95791,
-      0.0081
+      0.03384,
+      0.95798,
+      0.00818
      ],
      [
       0.0,
-      0.04935,
-      0.95065
+      0.0517,
+      0.9483
      ]
     ],
     "annual_vol": [
-     0.084,
-     0.18939,
-     0.48842
+     0.08403,
+     0.18946,
+     0.49056
     ],
     "annual_mean": [
-     0.28582,
-     -0.0625,
-     -0.62654
+     0.28572,
+     -0.06182,
+     -0.63746
     ],
     "expected_duration_days": [
-     30.67394,
-     23.75902,
-     20.26503
+     30.73811,
+     23.79793,
+     19.34208
     ]
    },
    "walk_forward_k": {
@@ -128,19 +128,19 @@
    "regime_stats_oos": [
     {
      "regime": "calm",
-     "share_of_days": 0.53423,
+     "share_of_days": 0.53378,
      "annual_return": 0.18827,
      "annual_vol": 0.08539
     },
     {
      "regime": "normal",
-     "share_of_days": 0.40277,
-     "annual_return": 0.01954,
-     "annual_vol": 0.18674
+     "share_of_days": 0.40328,
+     "annual_return": 0.01945,
+     "annual_vol": 0.18664
     },
     {
      "regime": "stressed",
-     "share_of_days": 0.063,
+     "share_of_days": 0.06295,
      "annual_return": -0.3722,
      "annual_vol": 0.52363
     }
@@ -208,67 +208,67 @@
    "out_of_sample_start": "2003-09-29",
    "metrics": {
     "buy_and_hold": {
-     "cagr": -0.00281,
-     "volatility": 0.05921,
-     "sharpe": -0.01801,
+     "cagr": -0.00307,
+     "volatility": 0.0592,
+     "sharpe": -0.02237,
      "max_drawdown": -0.25743,
-     "total_return": -0.06301,
-     "years": 23.09127,
-     "calmar": -0.01093,
+     "total_return": -0.06863,
+     "years": 23.11111,
+     "calmar": -0.01193,
      "time_invested": 1.0,
      "switches": 0
     },
     "hmm_filter": {
-     "cagr": -0.00271,
+     "cagr": -0.00297,
      "volatility": 0.04878,
-     "sharpe": -0.03122,
+     "sharpe": -0.03649,
      "max_drawdown": -0.24796,
-     "total_return": -0.06069,
-     "years": 23.09127,
-     "calmar": -0.01092,
-     "time_invested": 0.83794,
+     "total_return": -0.06633,
+     "years": 23.11111,
+     "calmar": -0.01196,
+     "time_invested": 0.83808,
      "switches": 287
     },
     "vol_rule": {
      "cagr": -0.00353,
-     "volatility": 0.03958,
-     "sharpe": -0.06967,
+     "volatility": 0.03956,
+     "sharpe": -0.06964,
      "max_drawdown": -0.17985,
      "total_return": -0.0785,
-     "years": 23.09127,
-     "calmar": -0.01965,
-     "time_invested": 0.53875,
+     "years": 23.11111,
+     "calmar": -0.01963,
+     "time_invested": 0.53829,
      "switches": 342
     },
     "hmm_lookahead": {
-     "cagr": 0.00489,
-     "volatility": 0.04084,
-     "sharpe": 0.13979,
-     "max_drawdown": -0.1655,
-     "total_return": 0.11916,
-     "years": 23.09127,
-     "calmar": 0.02953,
-     "time_invested": 0.78776,
+     "cagr": 0.00481,
+     "volatility": 0.04087,
+     "sharpe": 0.13794,
+     "max_drawdown": -0.16179,
+     "total_return": 0.11739,
+     "years": 23.11111,
+     "calmar": 0.02976,
+     "time_invested": 0.78812,
      "switches": 47
     }
    },
    "threshold_sensitivity": [
     {
      "threshold": 0.3,
-     "sharpe": -0.0043,
-     "cagr": -0.00119,
+     "sharpe": -0.00891,
+     "cagr": -0.0014,
      "max_drawdown": -0.18839
     },
     {
      "threshold": 0.5,
-     "sharpe": -0.03122,
-     "cagr": -0.00271,
+     "sharpe": -0.03649,
+     "cagr": -0.00297,
      "max_drawdown": -0.24796
     },
     {
      "threshold": 0.7,
-     "sharpe": -0.01274,
-     "cagr": -0.00202,
+     "sharpe": -0.0177,
+     "cagr": -0.00228,
      "max_drawdown": -0.27294
     }
    ],
@@ -280,9 +280,9 @@
      "stressed"
     ],
     "bic": {
-     "1": 6140.71535,
-     "2": 5065.03332,
-     "3": 4953.48738
+     "1": 6145.05914,
+     "2": 5070.39972,
+     "3": 4958.33564
     },
     "transition": [
      [
@@ -292,8 +292,8 @@
      ],
      [
       0.0057,
-      0.98003,
-      0.01427
+      0.98009,
+      0.01421
      ],
      [
       0.0,
@@ -303,18 +303,18 @@
     ],
     "annual_vol": [
      0.03555,
-     0.05252,
-     0.09259
+     0.05256,
+     0.09262
     ],
     "annual_mean": [
-     -0.01012,
-     0.03777,
-     -0.04737
+     -0.01005,
+     0.03712,
+     -0.04739
     ],
     "expected_duration_days": [
-     109.32579,
-     50.0766,
-     38.0466
+     109.33596,
+     50.22435,
+     38.05164
     ]
    },
    "walk_forward_k": {
@@ -324,19 +324,19 @@
    "regime_stats_oos": [
     {
      "regime": "calm",
-     "share_of_days": 0.46795,
+     "share_of_days": 0.46755,
      "annual_return": 0.00373,
      "annual_vol": 0.03826
     },
     {
      "regime": "normal",
-     "share_of_days": 0.36914,
-     "annual_return": 0.06242,
-     "annual_vol": 0.05368
+     "share_of_days": 0.36968,
+     "annual_return": 0.06157,
+     "annual_vol": 0.05369
     },
     {
      "regime": "stressed",
-     "share_of_days": 0.16291,
+     "share_of_days": 0.16277,
      "annual_return": -0.16945,
      "annual_vol": 0.10318
     }
@@ -404,67 +404,67 @@
    "out_of_sample_start": "2003-09-15",
    "metrics": {
     "buy_and_hold": {
-     "cagr": 0.10312,
-     "volatility": 0.18396,
-     "sharpe": 0.62584,
+     "cagr": 0.10488,
+     "volatility": 0.18399,
+     "sharpe": 0.6344,
      "max_drawdown": -0.44364,
-     "total_return": 8.68494,
-     "years": 23.13492,
-     "calmar": 0.23245,
+     "total_return": 9.06732,
+     "years": 23.15476,
+     "calmar": 0.2364,
      "time_invested": 1.0,
      "switches": 0
     },
     "hmm_filter": {
-     "cagr": 0.07819,
-     "volatility": 0.15388,
-     "sharpe": 0.56632,
+     "cagr": 0.07812,
+     "volatility": 0.15382,
+     "sharpe": 0.56608,
      "max_drawdown": -0.43816,
      "total_return": 4.70691,
-     "years": 23.13492,
-     "calmar": 0.17845,
-     "time_invested": 0.85626,
+     "years": 23.15476,
+     "calmar": 0.17829,
+     "time_invested": 0.85553,
      "switches": 268
     },
     "vol_rule": {
-     "cagr": 0.04309,
-     "volatility": 0.10809,
-     "sharpe": 0.44442,
+     "cagr": 0.04305,
+     "volatility": 0.10804,
+     "sharpe": 0.44423,
      "max_drawdown": -0.33916,
      "total_return": 1.65359,
-     "years": 23.13492,
-     "calmar": 0.12704,
-     "time_invested": 0.50703,
+     "years": 23.15476,
+     "calmar": 0.12693,
+     "time_invested": 0.5066,
      "switches": 314
     },
     "hmm_lookahead": {
-     "cagr": 0.12847,
-     "volatility": 0.14588,
-     "sharpe": 0.9017,
+     "cagr": 0.1291,
+     "volatility": 0.14578,
+     "sharpe": 0.90605,
      "max_drawdown": -0.28084,
-     "total_return": 15.38109,
-     "years": 23.13492,
-     "calmar": 0.45744,
-     "time_invested": 0.906,
+     "total_return": 15.63473,
+     "years": 23.15476,
+     "calmar": 0.45969,
+     "time_invested": 0.90506,
      "switches": 47
     }
    },
    "threshold_sensitivity": [
     {
      "threshold": 0.3,
-     "sharpe": 0.52283,
-     "cagr": 0.06878,
+     "sharpe": 0.5226,
+     "cagr": 0.06872,
      "max_drawdown": -0.43239
     },
     {
      "threshold": 0.5,
-     "sharpe": 0.56632,
-     "cagr": 0.07819,
+     "sharpe": 0.56608,
+     "cagr": 0.07812,
      "max_drawdown": -0.43816
     },
     {
      "threshold": 0.7,
-     "sharpe": 0.59009,
-     "cagr": 0.08623,
+     "sharpe": 0.59604,
+     "cagr": 0.08729,
      "max_drawdown": -0.4483
     }
    ],
@@ -476,41 +476,41 @@
      "stressed"
     ],
     "bic": {
-     "1": 20395.04223,
-     "2": 19191.46772,
-     "3": 19073.90412
+     "1": 20412.82487,
+     "2": 19210.08532,
+     "3": 19093.15058
     },
     "transition": [
      [
       0.98331,
-      0.01374,
-      0.00295
+      0.01373,
+      0.00296
      ],
      [
-      0.01471,
-      0.97571,
-      0.00958
+      0.01472,
+      0.97565,
+      0.00962
      ],
      [
-      0.00268,
-      0.05773,
-      0.93959
+      0.00262,
+      0.05803,
+      0.93935
      ]
     ],
     "annual_vol": [
      0.11367,
-     0.17504,
-     0.36541
+     0.17501,
+     0.3644
     ],
     "annual_mean": [
-     0.11463,
-     0.15888,
-     -0.27499
+     0.11451,
+     0.1599,
+     -0.2611
     ],
     "expected_duration_days": [
-     59.91521,
-     41.1672,
-     16.55386
+     59.91876,
+     41.07139,
+     16.48865
     ]
    },
    "walk_forward_k": {
@@ -520,21 +520,21 @@
    "regime_stats_oos": [
     {
      "regime": "calm",
-     "share_of_days": 0.47736,
+     "share_of_days": 0.47695,
      "annual_return": 0.15891,
      "annual_vol": 0.11176
     },
     {
      "regime": "normal",
-     "share_of_days": 0.37804,
+     "share_of_days": 0.37772,
      "annual_return": 0.17505,
      "annual_vol": 0.17785
     },
     {
      "regime": "stressed",
-     "share_of_days": 0.1446,
-     "annual_return": -0.30351,
-     "annual_vol": 0.33243
+     "share_of_days": 0.14533,
+     "annual_return": -0.29022,
+     "annual_vol": 0.33193
     }
    ],
    "events": [
@@ -600,67 +600,67 @@
    "out_of_sample_start": "2003-09-08",
    "metrics": {
     "buy_and_hold": {
-     "cagr": 0.04668,
-     "volatility": 0.43018,
-     "sharpe": 0.32448,
+     "cagr": 0.04667,
+     "volatility": 0.43017,
+     "sharpe": 0.32447,
      "max_drawdown": -0.9311,
-     "total_return": 1.87673,
-     "years": 23.1627,
+     "total_return": 1.87916,
+     "years": 23.18254,
      "calmar": 0.05013,
      "time_invested": 1.0,
      "switches": 0
     },
     "hmm_filter": {
      "cagr": 0.03442,
-     "volatility": 0.32341,
-     "sharpe": 0.26685,
+     "volatility": 0.32352,
+     "sharpe": 0.26689,
      "max_drawdown": -0.79314,
-     "total_return": 1.18965,
-     "years": 23.1627,
-     "calmar": 0.04339,
-     "time_invested": 0.91091,
+     "total_return": 1.1915,
+     "years": 23.18254,
+     "calmar": 0.0434,
+     "time_invested": 0.91099,
      "switches": 162
     },
     "vol_rule": {
-     "cagr": 0.04918,
-     "volatility": 0.22129,
-     "sharpe": 0.32769,
+     "cagr": 0.04847,
+     "volatility": 0.22122,
+     "sharpe": 0.32468,
      "max_drawdown": -0.76228,
-     "total_return": 2.04042,
-     "years": 23.1627,
-     "calmar": 0.06452,
-     "time_invested": 0.53075,
-     "switches": 325
+     "total_return": 1.9962,
+     "years": 23.18254,
+     "calmar": 0.06359,
+     "time_invested": 0.53064,
+     "switches": 326
     },
     "hmm_lookahead": {
-     "cagr": 0.05344,
-     "volatility": 0.3295,
-     "sharpe": 0.32315,
+     "cagr": 0.05343,
+     "volatility": 0.32959,
+     "sharpe": 0.32312,
      "max_drawdown": -0.80649,
-     "total_return": 2.3398,
-     "years": 23.1627,
-     "calmar": 0.06626,
-     "time_invested": 0.95597,
+     "total_return": 2.34261,
+     "years": 23.18254,
+     "calmar": 0.06625,
+     "time_invested": 0.95601,
      "switches": 20
     }
    },
    "threshold_sensitivity": [
     {
      "threshold": 0.3,
-     "sharpe": 0.26878,
-     "cagr": 0.0357,
+     "sharpe": 0.26881,
+     "cagr": 0.03571,
      "max_drawdown": -0.78601
     },
     {
      "threshold": 0.5,
-     "sharpe": 0.26685,
+     "sharpe": 0.26689,
      "cagr": 0.03442,
      "max_drawdown": -0.79314
     },
     {
      "threshold": 0.7,
-     "sharpe": 0.26048,
-     "cagr": 0.03152,
+     "sharpe": 0.26052,
+     "cagr": 0.03153,
      "max_drawdown": -0.78703
     }
    ],
@@ -672,20 +672,20 @@
      "stressed"
     ],
     "bic": {
-     "1": 31986.3152,
-     "2": 29559.33863,
-     "3": 29224.25208
+     "1": 32010.27455,
+     "2": 29584.77945,
+     "3": 29248.64065
     },
     "transition": [
      [
-      0.98176,
-      0.01824,
+      0.9818,
+      0.0182,
       0.0
      ],
      [
-      0.02404,
-      0.96899,
-      0.00697
+      0.02385,
+      0.9692,
+      0.00695
      ],
      [
       0.0,
@@ -694,19 +694,19 @@
      ]
     ],
     "annual_vol": [
-     0.2456,
-     0.42849,
-     1.32804
+     0.24556,
+     0.42828,
+     1.32781
     ],
     "annual_mean": [
-     0.26678,
-     -0.15395,
-     -0.99399
+     0.2663,
+     -0.15223,
+     -0.99484
     ],
     "expected_duration_days": [
-     54.81264,
-     32.25221,
-     15.67473
+     54.95511,
+     32.46446,
+     15.67369
     ]
    },
    "walk_forward_k": {
@@ -716,19 +716,19 @@
    "regime_stats_oos": [
     {
      "regime": "calm",
-     "share_of_days": 0.59363,
+     "share_of_days": 0.59312,
      "annual_return": 0.2095,
      "annual_vol": 0.26919
     },
     {
      "regime": "normal",
-     "share_of_days": 0.31729,
-     "annual_return": -0.00592,
-     "annual_vol": 0.37394
+     "share_of_days": 0.31787,
+     "annual_return": -0.00579,
+     "annual_vol": 0.37408
     },
     {
      "regime": "stressed",
-     "share_of_days": 0.08909,
+     "share_of_days": 0.08901,
      "annual_return": -0.86284,
      "annual_vol": 1.07475
     }
@@ -796,7 +796,7 @@
   "rows": [
    {
     "regime": "calm",
-    "share_of_days": 0.54735,
+    "share_of_days": 0.54662,
     "spread_annual_return": 0.00159,
     "spread_sharpe": 0.57348,
     "sp500_annual_return": 0.03845,
@@ -804,19 +804,19 @@
    },
    {
     "regime": "normal",
-    "share_of_days": 0.41531,
+    "share_of_days": 0.41582,
     "spread_annual_return": 0.00136,
-    "spread_sharpe": 0.40806,
-    "sp500_annual_return": 0.20688,
-    "sp500_sharpe": 1.1428
+    "spread_sharpe": 0.40754,
+    "sp500_annual_return": 0.20536,
+    "sp500_sharpe": 1.13499
    },
    {
     "regime": "stressed",
-    "share_of_days": 0.03734,
-    "spread_annual_return": 0.00527,
-    "spread_sharpe": 1.36407,
-    "sp500_annual_return": 0.68977,
-    "sp500_sharpe": 1.46625
+    "share_of_days": 0.03756,
+    "spread_annual_return": 0.00523,
+    "spread_sharpe": 1.35923,
+    "sp500_annual_return": 0.69533,
+    "sp500_sharpe": 1.48333
    }
   ]
  }
